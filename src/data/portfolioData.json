@@ -1,0 +1,245 @@
+{
+  "personal": {
+    "name": "Paidikala Mamatha",
+    "title": "Computer Science Engineering Student",
+    "subtitles": [
+      "Software Developer",
+      "Python Developer",
+      "Data Analytics Enthusiast",
+      "Cloud Computing Learner",
+      "Future Software Engineer"
+    ],
+    "heroHeading": "Hi, I'm Paidikala Mamatha",
+    "heroTagline": "Transforming ideas into intelligent software and meaningful data insights.",
+    "location": "Nandyal, Andhra Pradesh, India",
+    "email": "paidikalamamatha@gmail.com",
+    "phone": "+91 9848253880",
+    "resumeUrl": "/Mamatha_Paidikala_Resume.pdf",
+    "socials": {
+      "github": "https://github.com/paidikalamamatha",
+      "linkedin": "https://www.linkedin.com/in/paidikala-mamatha-7a4a63356/",
+      "hackerrank": "https://www.hackerrank.com/profile/paidikalamamatha"
+    }
+  },
+  "about": {
+    "bio": "I am Paidikala Mamatha, currently pursuing a Bachelor of Technology in Computer Science and Engineering at Rajeev Gandhi Memorial College of Engineering and Technology. I enjoy solving real-world problems through programming, data analytics, and cloud technologies. I continuously improve my skills by building projects, participating in hackathons, and learning new technologies.",
+    "cgpa": "8.3",
+    "careerGoal": "To become an excellent Software Engineer who develops impactful and scalable software solutions.",
+    "interests": [
+      "Software Development",
+      "Python",
+      "Java",
+      "SQL",
+      "Data Analytics",
+      "Tableau",
+      "Cloud Computing",
+      "Web Development"
+    ],
+    "whyHireMe": [
+      {
+        "title": "Analytical Problem Solving",
+        "description": "Solid understanding of Data Structures and Algorithms combined with a data-driven approach to solving coding challenges."
+      },
+      {
+        "title": "Cloud & Data Engineering Focus",
+        "description": "Hands-on exposure to building modern ETL pipelines and deploying applications on major cloud platforms like AWS and Azure."
+      },
+      {
+        "title": "Strong Collaborative Work Ethic",
+        "description": "Proven team player through hackathon participation (RGM CodeQuest '24) and collaborative academic projects."
+      },
+      {
+        "title": "Continuous Learning Mindset",
+        "description": "Constantly learning new libraries, cloud architectures, and dev tools to build scalable applications."
+      }
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "institution": "Rajeev Gandhi Memorial College of Engineering and Technology",
+      "branch": "Computer Science and Engineering",
+      "duration": "2024 – 2028",
+      "cgpa": "8.3",
+      "location": "Nandyal, Andhra Pradesh"
+    },
+    {
+      "degree": "Intermediate (MPC)",
+      "institution": "Narayana Junior College",
+      "branch": "Mathematics, Physics, Chemistry",
+      "duration": "2022 – 2024",
+      "cgpa": "9.5",
+      "location": "Kadapa, Andhra Pradesh"
+    },
+    {
+      "degree": "Matriculation",
+      "institution": "Theja EM School",
+      "branch": "General Education",
+      "duration": "2021 – 2022",
+      "cgpa": "9.8",
+      "location": "Kadapa, Andhra Pradesh"
+    }
+  ],
+  "skills": {
+    "programming": [
+      { "name": "Python", "level": 90 },
+      { "name": "Java", "level": 80 },
+      { "name": "C", "level": 75 },
+      { "name": "SQL", "level": 85 }
+    ],
+    "dataStructures": [
+      { "name": "Arrays", "level": 85 },
+      { "name": "Strings", "level": 85 },
+      { "name": "Linked Lists", "level": 80 },
+      { "name": "Stacks", "level": 80 },
+      { "name": "Queues", "level": 75 },
+      { "name": "Trees", "level": 70 },
+      { "name": "Graphs", "level": 65 },
+      { "name": "Recursion", "level": 80 }
+    ],
+    "databases": [
+      { "name": "SQL Server", "level": 80 },
+      { "name": "BigQuery", "level": 75 }
+    ],
+    "cloud": [
+      { "name": "AWS", "level": 80 },
+      { "name": "Google Cloud Platform", "level": 70 },
+      { "name": "Microsoft Azure", "level": 75 },
+      { "name": "Azure Data Factory", "level": 75 },
+      { "name": "Azure Databricks", "level": 80 }
+    ],
+    "analytics": [
+      { "name": "Tableau", "level": 85 }
+    ],
+    "web": [
+      { "name": "HTML", "level": 90 },
+      { "name": "CSS", "level": 85 }
+    ],
+    "devTools": [
+      { "name": "Git", "level": 85 },
+      { "name": "GitHub", "level": 90 },
+      { "name": "VS Code", "level": 95 }
+    ]
+  },
+  "projects": [
+    {
+      "id": "talent-acquisition-analytics",
+      "title": "Talent Acquisition Analytics Dashboard",
+      "category": "Data Analytics",
+      "duration": "July 2024 – September 2025",
+      "tech": ["Tableau", "Excel", "Data Visualization"],
+      "description": "Built an interactive Tableau dashboard to analyze recruitment data across departments and recruiters, optimizing hiring metrics and recruiter operations.",
+      "features": [
+        "Hiring metrics dashboard for active tracking",
+        "Applications funnel analysis & source monitoring",
+        "Recruiter insights & performance ranking",
+        "Department-wise visualization of headcounts",
+        "Attrition analysis and retention metrics",
+        "Time-to-join KPI calculations",
+        "Interactive filters for regions and roles",
+        "Dynamic charts & projections"
+      ],
+      "github": "https://github.com/paidikalamamatha/talent-acquisition-analytics",
+      "demo": "https://public.tableau.com"
+    },
+    {
+      "id": "azure-databricks-etl-pipeline",
+      "title": "Azure Databricks ETL Pipeline",
+      "category": "Data Engineering",
+      "duration": "October 2025 – December 2025",
+      "tech": ["Azure", "Databricks", "Python", "SQL", "Delta Lake", "Delta Live Tables", "Tableau", "REST APIs"],
+      "description": "Designed and implemented an end-to-end scalable ETL pipeline using Bronze-Silver-Gold (Medallion) architecture for YouTube Comments API data.",
+      "features": [
+        "End-to-End ETL Pipeline architecture",
+        "Delta Lake implementation with schema enforcement",
+        "Structured Streaming from comments queue",
+        "REST API integration with request throttling",
+        "SQL Window Functions for user analytics",
+        "Data cleaning and quality enforcement rules",
+        "Data deduplication across partitions",
+        "Dashboard Analytics integrated with Tableau link",
+        "Processed one million+ records efficiently"
+      ],
+      "github": "https://github.com/paidikalamamatha/azure-databricks-etl-pipeline",
+      "demo": "#"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AWS Academy Cloud Foundations",
+      "issuer": "Amazon Web Services (AWS)",
+      "description": "Completed comprehensive training on AWS Cloud computing concepts, core infrastructure services, cloud security compliance, pricing models, and architectural design principles.",
+      "skills": ["AWS Cloud", "Core Services", "Security", "Pricing", "Architecture"]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "RGM CODEQUEST '24",
+      "role": "24-Hour Hackathon Participant",
+      "focus": [
+        "Teamwork & Collaborative Coding",
+        "Problem Solving under Time Constraints",
+        "Scalable Software Development"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Python Development",
+      "description": "Developing robust, clean, and scalable scripts, automations, backend modules, and algorithmic solutions in Python.",
+      "icon": "Code2"
+    },
+    {
+      "title": "Data Analytics",
+      "description": "Building interactive visualizations, mining data patterns, and creating business dashboards in Tableau and Excel.",
+      "icon": "BarChart3"
+    },
+    {
+      "title": "Cloud Solutions",
+      "description": "Designing cloud architectures, deploying applications, and managing infrastructure using AWS, GCP, and Azure.",
+      "icon": "Cloud"
+    },
+    {
+      "title": "Web Development",
+      "description": "Crafting clean, responsive, and performance-oriented frontend layouts using HTML, CSS, and modern framework structures.",
+      "icon": "Laptop"
+    }
+  ],
+  "stats": [
+    { "label": "Projects Completed", "value": 2, "suffix": "+" },
+    { "label": "Programming Languages", "value": 4, "suffix": "+" },
+    { "label": "Cloud Platforms", "value": 5, "suffix": "+" },
+    { "label": "Hackathons", "value": 1, "suffix": "+" },
+    { "label": "CGPA", "value": 8.3, "suffix": "" }
+  ],
+  "faqs": [
+    {
+      "question": "What are your primary technical skills?",
+      "answer": "My core skillset includes Python development, database queries using SQL Server and Google BigQuery, data visualizations via Tableau, and cloud computing (AWS, Azure Data Factory, Azure Databricks)."
+    },
+    {
+      "question": "What is the Medallion (Bronze-Silver-Gold) architecture?",
+      "answer": "It is a data design pattern in Delta Lake where raw data is ingested into Bronze tables (raw data feed), cleaned/conformed into Silver tables (filtered, enriched, joined), and finally aggregated into Gold tables for business level insights and dashboards."
+    },
+    {
+      "question": "Are you open to internship opportunities?",
+      "answer": "Yes, I am highly motivated to work as a Software Engineering or Data Analytics intern. I want to apply my cloud, Python, and SQL skills to solve enterprise challenges."
+    },
+    {
+      "question": "Where are you located, and are you open to relocation?",
+      "answer": "I am currently based in Nandyal, Andhra Pradesh, India, and I am willing to relocate or work in a remote setup as needed."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Paidikala is an incredibly focused student. Her ability to grasp complex cloud architectures on AWS and Azure Databricks, and apply them to build actual data pipelines, is outstanding.",
+      "author": "Academic Mentor",
+      "title": "Rajeev Gandhi Memorial College of Engineering and Technology"
+    },
+    {
+      "quote": "Mamatha demonstrated excellent logic and calm problem-solving skills during our 24-hour hackathon. She handles high pressure with teamwork and structure.",
+      "author": "Hackathon Team Lead",
+      "title": "RGM CodeQuest '24"
+    }
+  ]
+}
